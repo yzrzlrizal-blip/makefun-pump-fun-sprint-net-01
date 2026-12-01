@@ -29,24 +29,24 @@ const STAKE_LAMPORTS = LAMPORTS_PER_SOL / 20n;
 /** A round trip must be at least this big to count toward the guardrail. */
 const MIN_BUY_LAMPORTS = LAMPORTS_PER_SOL / 100n;
 /** Trades a coin needs before it can be bought. */
-const MIN_TRADES = 4;
-/** Buy once the price is this far above the creation price (12%). */
-const BUY_RISE_NUM = 112n;
+const MIN_TRADES = 5;
+/** Buy once the price is this far above the creation price (5%). */
+const BUY_RISE_NUM = 105n;
 const BUY_RISE_DEN = 100n;
-/** Take profit: sell at +50% over the buy price. */
-const TAKE_PROFIT_NUM = 150n;
+/** Take profit: sell at +80% over the buy price. */
+const TAKE_PROFIT_NUM = 180n;
 const TAKE_PROFIT_DEN = 100n;
-/** Arm the trailing stop once the price is +25% over the buy price. */
-const TRAIL_ARM_NUM = 125n;
+/** Arm the trailing stop once the price is +20% over the buy price. */
+const TRAIL_ARM_NUM = 120n;
 const TRAIL_ARM_DEN = 100n;
-/** Trailing stop: sell at 15% below the peak since the buy. */
-const TRAIL_DROP_NUM = 85n;
+/** Trailing stop: sell at 10% below the peak since the buy. */
+const TRAIL_DROP_NUM = 90n;
 const TRAIL_DROP_DEN = 100n;
-/** Stop loss: sell at -35% under the buy price. */
-const STOP_LOSS_NUM = 65n;
+/** Stop loss: sell at -15% under the buy price. */
+const STOP_LOSS_NUM = 85n;
 const STOP_LOSS_DEN = 100n;
-/** Give up on a flat coin after this many slots (~3.3h at 0.4s/slot). */
-const STALE_SLOTS = 30_000;
+/** Give up on a flat coin after this many slots (~1.7h at 0.4s/slot). */
+const STALE_SLOTS = 15_000;
 /** Slippage allowance on fills (10%). */
 const BUY_SLIPPAGE_BPS = 1000;
 const SELL_SLIPPAGE_BPS = 1000;
